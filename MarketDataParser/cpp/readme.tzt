@@ -1,0 +1,11 @@
+Initial Design for software only implemenation: 
+
+server application: 
+1) receive multicast udp messages
+2) Parses binary message to object
+3) Places order to be picked up by order book application
+
+Order book application: 
+1) Make multithreaded? Investigate benefits / drawbacks
+2) Pick up order from parser buffer
+3) executes order
